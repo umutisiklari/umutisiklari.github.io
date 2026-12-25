@@ -44,17 +44,17 @@ const questions = [
 const characters = {
     oyku: {
         name: "Öykü Yılmaz",
-        image: "images/oyku.jpg",
+        image: "oyku.jpg",
         description: "Duygusal, empatik ve düşündüğünden çok daha güçlüsün. Sevdiklerinle derin bağlar kuruyorsun."
     },
     can: {
         name: "Can Demir",
-        image: "images/can.jpg",
+        image: "can.jpg",
         description: "Sessiz, güvenilir ve gizemlisin. Hislerini herkese göstermesen de sevdiklerine değer veriyorsun."
     },
     burak: {
         name: "Burak Kaya",
-        image: "images/burak.jpg",
+        image: "burak.jpg",
         description: "Enerjik, samimi ve eğlencelisin. Bulunduğun ortama neşe katıyorsun."
     }
 };
